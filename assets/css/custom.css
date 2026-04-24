@@ -1,0 +1,153 @@
+:root{
+  --khmer-font: "Khmer OS Battambang","Battambang",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans","Liberation Sans",sans-serif;
+  --khmer-moul-font: "Khmer OS Moul Light","Moul","Khmer OS Battambang","Battambang",sans-serif;
+}
+
+body, .content-wrapper, .main-header, .main-sidebar, .brand-text, .nav-link, .card-title, .info-box-text, .info-box-number, .btn, .form-control, label, .dropdown-item, .breadcrumb, .small-box, table, .dt-button {
+  font-family: var(--khmer-font) !important;
+}
+
+.brand-image{
+  background: #fff;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+/* Sidebar brand tuning */
+.main-sidebar .brand-link{
+  min-height: 66px;
+  display: flex;
+  align-items: center;
+}
+.main-sidebar .school-brand-logo{
+  width: 40px;
+  height: 40px;
+  max-height: 40px;
+  object-fit: contain;
+  background: transparent !important;
+  border-radius: 0;
+  padding: 0;
+  border: none;
+}
+.main-sidebar .school-brand-text{
+  font-family: var(--khmer-moul-font) !important;
+  font-size: 14px !important;
+  line-height: 1.2;
+  letter-spacing: 0;
+  font-weight: 400 !important;
+  color: #ffffff !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+  white-space: nowrap !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  margin-left: 10px;
+  display: inline-block;
+  max-width: 205px;
+}
+
+.main-header .lang-switcher-nav{
+  gap: .3rem;
+  margin-right: .35rem;
+}
+.main-header .lang-flag-btn{
+  padding: .22rem .46rem !important;
+  border: 1px solid #ced4da;
+  border-radius: 999px;
+  line-height: 1;
+  background: #fff;
+}
+.main-header .lang-flag-btn .lang-flag{
+  font-size: 1rem;
+}
+.main-header .lang-flag-btn.active{
+  background: #007bff;
+  border-color: #007bff;
+  box-shadow: 0 0 0 .1rem rgba(0, 123, 255, .15);
+}
+
+/* DataTables */
+div.dataTables_wrapper div.dataTables_filter input{
+  margin-left: .5em;
+  display: inline-block;
+  width: auto;
+}
+
+/* Responsive improvements */
+.card-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+@media (max-width: 991.98px) {
+  .content-header .breadcrumb {
+    float: none !important;
+    margin-top: 0.5rem;
+  }
+
+  .main-header .navbar-nav .nav-link span {
+    max-width: 130px;
+    display: inline-block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    vertical-align: middle;
+    white-space: nowrap;
+  }
+
+  .dataTables_wrapper .dt-buttons {
+    margin-bottom: 0.5rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .content-header h1 {
+    font-size: 1.25rem;
+  }
+
+  .card-header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .card-header > .card-tools {
+    margin-top: 0 !important;
+    width: 100%;
+  }
+
+  .card-header > .card-tools .btn {
+    width: 100%;
+  }
+
+  .nav-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+  }
+
+  .nav-tabs .nav-item {
+    flex: 0 0 auto;
+  }
+
+  .dataTables_wrapper .row > div {
+    margin-bottom: 0.5rem;
+  }
+
+  div.dataTables_wrapper div.dataTables_filter input {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 0.25rem;
+  }
+
+  div.dataTables_wrapper div.dataTables_filter label,
+  div.dataTables_wrapper div.dataTables_length label {
+    width: 100%;
+  }
+
+  .table-responsive {
+    border: 0;
+  }
+}
+
